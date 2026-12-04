@@ -1,0 +1,7 @@
+GitPython
+python-dotenv
+tree-sitter
+tree-sitter-python
+sentence-transformers
+qdrant-client
+google-genai
